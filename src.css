@@ -1,0 +1,203 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 3px;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 0, "opsz" 20;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.hero-glow-light {
+  background-image: radial-gradient(
+    70% 55% at 50% 0%,
+    rgba(210, 248, 61, 0.24) 0%,
+    rgba(37, 99, 235, 0.08) 45%,
+    rgba(245, 242, 234, 0) 80%
+  );
+}
+
+.card-glow-lime {
+  background-image: radial-gradient(
+    90% 90% at 100% 0%,
+    rgba(210, 248, 61, 0.16) 0%,
+    rgba(255, 255, 255, 0) 70%
+  );
+}
+
+[data-reveal] {
+  opacity: 1;
+  transform: none;
+}
+
+.motion-ready [data-reveal] {
+  opacity: 0;
+  transform: translateY(12px);
+  transition:
+    opacity 420ms ease-out,
+    transform 420ms ease-out;
+}
+
+.motion-ready [data-reveal].is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#features article,
+#why-niyyah .rounded-md,
+#download-card-mac,
+#download-card-win,
+.step-btn {
+  transition:
+    border-color 160ms ease-out,
+    background-color 160ms ease-out,
+    transform 160ms ease-out,
+    box-shadow 160ms ease-out;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  #features article:hover,
+  #why-niyyah .rounded-md:hover,
+  #download-card-mac:hover,
+  #download-card-win:hover,
+  .step-btn:hover {
+    transform: translateY(-2px);
+  }
+}
+
+@media (max-width: 639px) {
+  main > section:first-child h1 {
+    font-size: 28px;
+    line-height: 32px;
+    letter-spacing: -0.6px;
+  }
+
+  header > div {
+    padding-inline: 1rem;
+  }
+
+  header > div > div:last-child > a {
+    gap: 0.25rem;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.75rem;
+  }
+
+  main > section > div,
+  footer > div {
+    padding-inline: 1rem;
+  }
+
+  main > section > div {
+    padding-block: 2rem;
+  }
+
+  main > section:first-child > div {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+
+  #product-preview {
+    border-radius: 0.5rem;
+  }
+
+  #product-preview > div:first-child {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding-inline: 0.75rem;
+  }
+
+  #product-preview > div:first-child > span:last-child {
+    font-size: 0.625rem;
+  }
+
+  #product-preview .app-shell > div:last-child {
+    padding: 0.75rem;
+  }
+
+  #features article,
+  #download-card-mac,
+  #download-card-win {
+    padding: 1rem;
+  }
+
+  #download-card-mac > div:last-child,
+  #download-card-win > div:last-child {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  footer > div > div:last-child {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 359px) {
+  .max-w-6xl {
+    padding-inline: 0.75rem;
+  }
+
+  header > div {
+    gap: 0.5rem;
+    padding-inline: 0.75rem;
+  }
+
+  header > div > div:last-child > a {
+    font-size: 0.6875rem;
+  }
+
+  main > section > div,
+  footer > div {
+    padding-inline: 0.75rem;
+  }
+}
+
+@media (min-width: 640px) and (max-width: 767px) {
+  main > section > div,
+  footer > div {
+    padding-inline: 1.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

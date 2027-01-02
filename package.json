@@ -1,0 +1,11 @@
+{
+  "name": "niyyah-site",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "tailwindcss -i ./src.css -o ./styles.css --minify && node ./build.js"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}
